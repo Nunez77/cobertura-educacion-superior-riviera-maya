@@ -1,0 +1,102 @@
+clave,valor
+riv_priv_pct_lugares_6,65.7 %
+riv_priv_pct_sin_cubrir_6,71.7 %
+riv_sin_cubrir_6,"3,613"
+riv_priv_pct_sin_cubrir_2020-2021,57.7 %
+riv_priv_pct_sin_cubrir_2021-2022,84.5 %
+riv_priv_pct_sin_cubrir_2022-2023,57.5 %
+riv_priv_pct_sin_cubrir_2023-2024,82.1 %
+riv_priv_pct_sin_cubrir_2024-2025,92.0 %
+riv_priv_pct_sin_cubrir_2025-2026,48.5 %
+riv_priv_pct_sin_cubrir_min,48.5 %
+riv_priv_pct_sin_cubrir_max,92.0 %
+riv_ciclos_priv_mayoria,5
+riv_ciclos_pub_mas_sin_inscripcion,0
+cun_priv_pct_lugares_6,60.6 %
+cun_priv_pct_sin_cubrir_6,72.7 %
+cun_sin_cubrir_6,"19,170"
+cun_priv_pct_sin_cubrir_2020-2021,74.9 %
+cun_priv_pct_sin_cubrir_2021-2022,64.4 %
+cun_priv_pct_sin_cubrir_2022-2023,75.5 %
+cun_priv_pct_sin_cubrir_2023-2024,70.9 %
+cun_priv_pct_sin_cubrir_2024-2025,85.6 %
+cun_priv_pct_sin_cubrir_2025-2026,71.9 %
+cun_priv_pct_sin_cubrir_min,64.4 %
+cun_priv_pct_sin_cubrir_max,85.6 %
+cun_ciclos_priv_mayoria,6
+cun_ciclos_pub_mas_sin_inscripcion,5
+riv_priv_sin_insc_min_sin_2020,7.1 %
+riv_priv_sin_insc_max_sin_2020,23.9 %
+riv_2020_inst_max_sin_inscripcion,"3,099"
+ut_lugares_2024-2025,562
+ut_sin_cubrir_2024-2025,0
+ut_nuevo_ingreso_2024-2025,562
+ut_lugares_2025-2026,820
+ut_sin_cubrir_2025-2026,196
+ut_nuevo_ingreso_2025-2026,624
+ut_pct_de_sin_cubrir_pub_2025-2026,71.8 %
+jov_var_Solidaridad,11.7 %
+mat_var_Solidaridad,85.7 %
+censo_20_24_Solidaridad,"30,171"
+censo_tasa_2020_Solidaridad,14.6
+conapo_menos_censo_Solidaridad,"3,584"
+conapo_menos_censo_pct_Solidaridad,11.9 %
+censo_total_Solidaridad,"333,800"
+conapo_total_2020_Solidaridad,"345,978"
+conapo_menos_censo_total_pct_Solidaridad,3.6 %
+censo_no_especificado_Solidaridad,"11,102"
+censo_no_especificado_pct_Solidaridad,3.3 %
+jov_var_Puerto Morelos,9.4 %
+mat_var_Puerto Morelos,15.5 %
+censo_20_24_Puerto Morelos,"2,272"
+censo_tasa_2020_Puerto Morelos,2.6
+conapo_menos_censo_Puerto Morelos,171
+conapo_menos_censo_pct_Puerto Morelos,7.5 %
+censo_total_Puerto Morelos,"26,921"
+conapo_total_2020_Puerto Morelos,"27,588"
+conapo_menos_censo_total_pct_Puerto Morelos,2.5 %
+censo_no_especificado_Puerto Morelos,60
+censo_no_especificado_pct_Puerto Morelos,0.2 %
+jov_var_Tulum,5.7 %
+mat_var_Tulum,n. a.
+censo_20_24_Tulum,"4,720"
+censo_tasa_2020_Tulum,0.0
+conapo_menos_censo_Tulum,207
+conapo_menos_censo_pct_Tulum,4.4 %
+censo_total_Tulum,"46,721"
+conapo_total_2020_Tulum,"48,111"
+conapo_menos_censo_total_pct_Tulum,3.0 %
+censo_no_especificado_Tulum,64
+censo_no_especificado_pct_Tulum,0.1 %
+jov_var_riv,10.8 %
+mat_var_riv,89.2 %
+jov_var_Benito Juárez,-4.0 %
+mat_var_Benito Juárez,13.9 %
+censo_20_24_Benito Juárez,"82,839"
+censo_tasa_2020_Benito Juárez,31.0
+conapo_menos_censo_Benito Juárez,"5,661"
+conapo_menos_censo_pct_Benito Juárez,6.8 %
+censo_total_Benito Juárez,"911,503"
+conapo_total_2020_Benito Juárez,"931,682"
+conapo_menos_censo_total_pct_Benito Juárez,2.2 %
+censo_no_especificado_Benito Juárez,"9,244"
+censo_no_especificado_pct_Benito Juárez,1.0 %
+jov_var_Cozumel,-5.7 %
+mat_var_Cozumel,-9.2 %
+censo_20_24_Cozumel,"7,056"
+censo_tasa_2020_Cozumel,20.1
+conapo_menos_censo_Cozumel,416
+conapo_menos_censo_pct_Cozumel,5.9 %
+censo_total_Cozumel,"88,626"
+conapo_total_2020_Cozumel,"89,487"
+conapo_menos_censo_total_pct_Cozumel,1.0 %
+censo_no_especificado_Cozumel,27
+censo_no_especificado_pct_Cozumel,0.0 %
+censo_20_24_riv,"37,163"
+censo_tasa_2020_riv,12.0
+conapo_menos_censo_riv,"3,962"
+conapo_menos_censo_pct_riv,10.7 %
+riv_matricula_todos_niveles_2020,"4,607"
+riv_matricula_sin_tsu_lic_2020,156
+riv_matricula_todos_niveles_2025,"8,809"
+riv_matricula_sin_tsu_lic_2025,389

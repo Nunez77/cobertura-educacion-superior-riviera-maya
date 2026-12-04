@@ -1,0 +1,6 @@
+# Insumos de cobertura-educacion-superior-riviera-maya, 4-dic-2026. anuies_norte_demanda_programa_ciclo.csv, anuies_norte_qroo_resumen_municipio_nivel.csv y demanda_oferta.py: copias de datos/educacion-superior-riviera-maya/insumos (mismo hash; de /opt/carreras del VPS). cpv2020_b_qroo_01_poblacion.xlsx: INEGI, Censo 2020, cuestionario básico, Quintana Roo, de https://www.inegi.org.mx/contenidos/programas/ccpv/2020/tabulados/cpv2020_b_qroo_01_poblacion.xlsx, bajado el 3-dic-2026. pobproy_quinq1.csv: CONAPO, proyección municipal 1990-2040 por sexo y grupo quinquenal, población a mitad de año, de datos.gob.mx, entregado por Fernando el 4-dic-2026. Regenerado entero el 4-dic-2026.
+423e3458e942d1f093c3a83ff418127d1b22898736957ab594d5915658eaa17c  ./anuies_norte_demanda_programa_ciclo.csv
+1846e2decf1071baa5f510cd7e98f30aeabb82206e8b294cf04bc86b65a7c85c  ./anuies_norte_qroo_resumen_municipio_nivel.csv
+9d21c49565fe9519c405e614e3f392d3241bd370a9b0169dab6e90a4e7473821  ./cpv2020_b_qroo_01_poblacion.xlsx
+3019c2175386f8eb2e0a6a50735dc99108175e52b0bd72cdee11aafc4a6a117c  ./demanda_oferta.py
+1a8f07be08de082a0c33404f0fbce9d9292845a8c8290153a6ad2e1889bab31a  ./pobproy_quinq1.csv
